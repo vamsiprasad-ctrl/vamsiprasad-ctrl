@@ -1,70 +1,97 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vamsiprasad-ctrl/vamsiprasad-ctrl/main/profile-photo-grid.svg" width="150" alt="Vamsi Prasad animated pixel portrait" />
+<img src="https://raw.githubusercontent.com/vamsiprasad-ctrl/vamsiprasad-ctrl/main/profile-photo-grid.svg" width="180" alt="Animated pixel portrait of Vamsi Prasad" />
 
-# Vamsi Prasad
+# VAMSI PRASAD
 
-### Data Science Student | Full-Stack Developer | AI Enthusiast
-
-Building practical products with clean code, thoughtful UI, and AI-powered ideas.
+### Data Science Student · Full-Stack Developer · AI Enthusiast
 
 <p>
-<a href="https://github.com/vamsiprasad-ctrl"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/vamsiprasadpurum"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://vamsiprasadpurum.netlify.app"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/BUILDING-AI%20%26%20DATA%20PRODUCTS-b91c1c?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OPEN%20TO-OPPORTUNITIES-111827?style=for-the-badge" />
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/vamsiprasadpurum">LinkedIn</a> ·
+  <a href="https://vamsiprasadpurum.netlify.app">Portfolio</a> ·
+  <a href="mailto:vamsiprasadpurum@gmail.com">Email</a>
 </p>
 
 </div>
 
 ---
 
-## About Me
+<table>
+<tr>
+<td width="52%" valign="top">
 
-I am a B.Tech Computer Science student specialising in Data Science at Madanapalle Institute of Technology & Science. I enjoy turning ideas into useful applications through software development, data, machine learning, and modern user interfaces.
+## ABOUT / GIT LOG
 
-- Exploring AI, machine learning, and data-driven products
-- Building responsive full-stack applications
-- Interested in open source and real-world problem solving
-- Always learning and improving one project at a time
+```text
+●  studying computer science & data science
+│
+●  building useful full-stack applications
+│
+●  exploring machine learning and AI
+│
+●  designing clean, modern user experiences
+│
+●  learning in public and shipping projects
+```
 
-## Current Focus
+</td>
+<td width="48%" valign="top">
 
-- Python and data science foundations
-- React, JavaScript, and full-stack development
-- AI-assisted applications and automation
-- UI/UX design with Figma and Canva
-- Clean architecture, Git, and deployment
+## CURRENT FOCUS
 
-## Tech Stack
+```text
+01  Python + data science
+02  React + full-stack development
+03  AI-assisted applications
+04  UI/UX with Figma
+05  Git, deployment and open source
+```
 
-<p>
+</td>
+</tr>
+</table>
+
+## STACK / TOOLS
+
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,nodejs,express,mongodb,git,github,figma" />
-</p>
 
-## Featured Projects
+</div>
 
-| Project | Description |
-| --- | --- |
-| [She-Shield](https://github.com/vamsiprasad-ctrl/She-Shield) | AI and IoT-based women safety analytics concept |
-| [Task-Track](https://github.com/vamsiprasad-ctrl/Task-Track) | Task management application for organised work |
-| [AI Chatbot](https://github.com/vamsiprasad-ctrl/Ai-chatbot) | Conversational AI project |
-| [Portfolio](https://github.com/vamsiprasad-ctrl/Vamsi-Portfolio) | Personal portfolio and project showcase |
+## GITHUB STATS
 
-## GitHub Activity
+<div align="center">
 
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vamsiprasad-ctrl&show_icons=true&hide_border=true&theme=transparent" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=vamsiprasad-ctrl&hide_border=true&theme=transparent" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vamsiprasad-ctrl&show_icons=true&hide_border=true&title_color=b91c1c&icon_color=b91c1c&text_color=6b7280&bg_color=00000000" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=vamsiprasad-ctrl&hide_border=true&ring=b91c1c&fire=b91c1c&currStreakLabel=b91c1c&background=00000000" />
 
-## Let's Connect
+</div>
 
-I am open to learning opportunities, collaborative projects, and conversations around software, data, and AI.
+## FEATURED PROJECTS
 
-<p align="center">
-<a href="mailto:vamsiprasadpurum@gmail.com">Email</a> &bull;
-<a href="https://www.linkedin.com/in/vamsiprasadpurum">LinkedIn</a> &bull;
-<a href="https://vamsiprasadpurum.netlify.app">Portfolio</a>
-</p>
+<table>
+<tr>
+<td width="50%"><b><a href="https://github.com/vamsiprasad-ctrl/She-Shield">SHE-SHIELD</a></b><br/>AI and IoT-based women safety analytics concept.</td>
+<td width="50%"><b><a href="https://github.com/vamsiprasad-ctrl/Task-Track">TASK-TRACK</a></b><br/>Task management application for organised work.</td>
+</tr>
+<tr>
+<td width="50%"><b><a href="https://github.com/vamsiprasad-ctrl/Ai-chatbot">AI CHATBOT</a></b><br/>Conversational AI project.</td>
+<td width="50%"><b><a href="https://github.com/vamsiprasad-ctrl/Vamsi-Portfolio">PORTFOLIO</a></b><br/>Personal portfolio and project showcase.</td>
+</tr>
+</table>
 
-<p align="center">Thanks for visiting my profile!</p>
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vamsiprasad-ctrl&bg_color=00000000&color=b91c1c&line=b91c1c&point=111827&area=true&hide_border=true" width="96%" />
+
+<br/>
+
+<sub>Thanks for visiting. Build something useful today.</sub>
+
+</div>
