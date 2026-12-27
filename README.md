@@ -1,184 +1,70 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img alt="GitHub Profile Banner" src="./dark.svg" width="100%">
-</picture>
+<img src="https://avatars.githubusercontent.com/u/150150856?v=4" width="150" alt="Vamsi Prasad" />
 
-<br><br>
+# Vamsi Prasad
 
-# Hi 👋 I'm Vamsi Prasad
+### Data Science Student | Full-Stack Developer | AI Enthusiast
 
-### Frontend Engineer • Full Stack Developer • AI Enthusiast
-
-Building modern web experiences with beautiful UI, scalable architecture, and clean code.
+Building practical products with clean code, thoughtful UI, and AI-powered ideas.
 
 <p>
-
-<a href="https://github.com/vamsiprasad-ctrl">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/vamsiprasadpurum">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://vamsiprasadpurum.netlify.app">
-<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
+<a href="https://github.com/vamsiprasad-ctrl"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/vamsiprasadpurum"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://vamsiprasadpurum.netlify.app"><img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
 </div>
 
 ---
 
-# About Me
+## About Me
 
-I'm a final-year Computer Science (Data Science) student passionate about building beautiful products, solving real-world problems, and exploring AI-powered applications.
+I am a B.Tech Computer Science student specialising in Data Science at Madanapalle Institute of Technology & Science. I enjoy turning ideas into useful applications through software development, data, machine learning, and modern user interfaces.
 
-I enjoy designing modern user interfaces, creating scalable web applications, and learning new technologies every day.
+- Exploring AI, machine learning, and data-driven products
+- Building responsive full-stack applications
+- Interested in open source and real-world problem solving
+- Always learning and improving one project at a time
 
----
+## Current Focus
 
-# Current Focus
+- Python and data science foundations
+- React, JavaScript, and full-stack development
+- AI-assisted applications and automation
+- UI/UX design with Figma and Canva
+- Clean architecture, Git, and deployment
 
-- Modern React & Next.js
-- Full Stack Development
-- Artificial Intelligence
-- UI/UX Engineering
-- Open Source
-- Cloud Technologies
-
----
-
-# Tech Stack
-
-### Languages
+## Tech Stack
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=python"/>
-<img src="https://skillicons.dev/icons?i=js"/>
-<img src="https://skillicons.dev/icons?i=ts"/>
-<img src="https://skillicons.dev/icons?i=html"/>
-<img src="https://skillicons.dev/icons?i=css"/>
-
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,nodejs,express,mongodb,git,github,figma" />
 </p>
 
----
+## Featured Projects
 
-### Frontend
+| Project | Description |
+| --- | --- |
+| [She-Shield](https://github.com/vamsiprasad-ctrl/She-Shield) | AI and IoT-based women safety analytics concept |
+| [Task-Track](https://github.com/vamsiprasad-ctrl/Task-Track) | Task management application for organised work |
+| [AI Chatbot](https://github.com/vamsiprasad-ctrl/Ai-chatbot) | Conversational AI project |
+| [Portfolio](https://github.com/vamsiprasad-ctrl/Vamsi-Portfolio) | Personal portfolio and project showcase |
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=react"/>
-<img src="https://skillicons.dev/icons?i=nextjs"/>
-<img src="https://skillicons.dev/icons?i=tailwind"/>
-<img src="https://skillicons.dev/icons?i=redux"/>
-
-</p>
-
----
-
-### Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs"/>
-<img src="https://skillicons.dev/icons?i=express"/>
-
-</p>
-
----
-
-### Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mongodb"/>
-<img src="https://skillicons.dev/icons?i=postgres"/>
-
-</p>
-
----
-
-### DevOps & Cloud
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=docker"/>
-<img src="https://skillicons.dev/icons?i=aws"/>
-<img src="https://skillicons.dev/icons?i=git"/>
-<img src="https://skillicons.dev/icons?i=github"/>
-
-</p>
-
----
-
-# Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=vscode"/>
-<img src="https://skillicons.dev/icons?i=figma"/>
-<img src="https://skillicons.dev/icons?i=postman"/>
-
-</p>
-
----
-
-# GitHub Analytics
+## GitHub Activity
 
 <p align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vamsiprasad-ctrl&show_icons=true&hide_border=true&theme=transparent"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=vamsiprasad-ctrl&hide_border=true&theme=transparent"/>
-
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vamsiprasad-ctrl&show_icons=true&hide_border=true&theme=transparent" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=vamsiprasad-ctrl&hide_border=true&theme=transparent" />
 </p>
 
----
+## Let's Connect
+
+I am open to learning opportunities, collaborative projects, and conversations around software, data, and AI.
 
 <p align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vamsiprasad-ctrl&theme=github-compact&hide_border=true"/>
-
+<a href="mailto:vamsiprasadpurum@gmail.com">Email</a> &bull;
+<a href="https://www.linkedin.com/in/vamsiprasadpurum">LinkedIn</a> &bull;
+<a href="https://vamsiprasadpurum.netlify.app">Portfolio</a>
 </p>
 
----
-
-# Featured Projects
-
-Coming Soon...
-
----
-
-# Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/vamsiprasad-ctrl">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/vamsiprasadpurum">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="https://vamsiprasadpurum.netlify.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile ❤️
-
-⭐ If you like my work, consider starring my repositories!
-
-</div>
+<p align="center">Thanks for visiting my profile!</p>
