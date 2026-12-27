@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/150150856?v=4" width="150" alt="Vamsi Prasad" />
+<img src="https://raw.githubusercontent.com/vamsiprasad-ctrl/vamsiprasad-ctrl/main/profile-photo-grid.svg" width="150" alt="Vamsi Prasad animated pixel portrait" />
 
 # Vamsi Prasad
 
